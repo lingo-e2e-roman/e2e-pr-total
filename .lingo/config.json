@@ -3,5 +3,5 @@
   "sourceLocale": "en",
   "targetLocales": ["de"],
   "files": [{ "pattern": "locales/en/*.json" }],
-  "github": { "workflows": { "onPullRequest": { "enabled": true } } }
+  "github": { "safety": { "requireApproval": true }, "workflows": { "onPullRequest": { "enabled": true } } }
 }
